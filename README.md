@@ -1,7 +1,8 @@
 # Richard Ewing
 
 **Product Executive, Systems Architect & Builder**
-Architect of [Exogram.ai](https://exogram.ai) | Founder of [CareerWin.ai](https://careerwin.ai) | Author at [RichardEwing.io](https://richardewing.io)
+
+Architect of [Exogram.ai](https://exogram.ai) · Founder of [CareerWin.ai](https://careerwin.ai) · Author at [RichardEwing.io](https://richardewing.io)
 
 I design and ship production AI systems, deterministic safety gates, browser automation engines, and edge web platforms on Cloudflare Workers, Next.js, TypeScript, and Python.
 
