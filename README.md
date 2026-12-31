@@ -7,7 +7,7 @@ I build software that cuts out busywork and write about what AI actually costs c
 ### What I Build
 
 - **[Exogram](https://exogram.ai)** - One conversational AI backed by a personal memory network that remembers your work, people, and home life so you stop repeating yourself across four paid chatbots. ([open blueprint](https://github.com/Richard-Ewing/exogram-protocol-rfc))
-- **[CareerWin](https://careerwin.ai)** - Honest job-search software built strictly from work you actually did: checks your LinkedIn dates before background checks flag them, runs a blunt 4-person hiring panel before you apply, and stops employer forms from wiping your answers. ([architecture](https://github.com/Richard-Ewing/careerwin))
+- **[CareerWin](https://careerwin.ai)** - Honest job-search software built strictly from work you actually did: checks your LinkedIn dates before background checks flag them, runs a blunt 4-person hiring panel before you apply, and stops employer forms from wiping your answers. ([Chrome extension](https://chromewebstore.google.com/detail/careerwin-ai-job-applicat/hndikjplphkgdhlkhhflflmfeefkgeaa) · [code](https://github.com/Richard-Ewing/careerwin))
 - **[RichardEwing.io](https://richardewing.io)** - Free AI cost calculators and blunt field guides helping CEOs and CFOs see whether AI spending actually pays off. ([33 engineering decisions](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md))
 
 ### Selected Writing
