@@ -6,9 +6,20 @@ Most software leaves you doing the cleanup yourself. I build three products to s
 
 ### What I Build
 
-- **[Exogram](https://exogram.ai)** - You shouldn't pay $80 a month across four chatbots just to re-explain your life every Monday morning. Exogram is one calm chat that remembers your work, your people, and your home schedule, builds real drafts beside the chat, and asks before sending anything. ([blueprint](https://github.com/Richard-Ewing/exogram-protocol-rfc))
+- **[Exogram](https://exogram.ai)** - You shouldn't pay $80 a month across four chatbots just to re-explain your life every Monday morning. Exogram is one calm chat that remembers your work, your people, and your home schedule, builds real drafts beside the chat, and asks before sending anything. ([protocol](https://github.com/Richard-Ewing/exogram-protocol-rfc) · [SDK](https://github.com/Richard-Ewing/exogram-sdk) · [benchmark report](https://github.com/Richard-Ewing/exogram-sdk/blob/main/benchmarks/BENCHMARK_REPORT_V9.md))
 - **[CareerWin](https://careerwin.ai)** - Sending 40 applications and hearing silence breaks people down, and AI resume writers make it worse by making up fake numbers you can't defend in an interview. CareerWin builds strictly from work you actually did, catches LinkedIn date mismatches before background checks do, and gives you blunt feedback from a 4-person hiring panel before you apply. ([Chrome extension](https://chromewebstore.google.com/detail/careerwin-ai-job-applicat/hndikjplphkgdhlkhhflflmfeefkgeaa) · [code](https://github.com/Richard-Ewing/careerwin))
 - **[RichardEwing.io](https://richardewing.io)** - Buying AI seats takes ten minutes. Explaining to a skeptical CFO six months later why your software bill doubled while real work stayed flat is where leaders lose trust. Free cost calculators and blunt field notes for CEOs, CFOs, and team leads. ([33 written decisions](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md))
+
+### Flagship Architecture: Exogram v9.0
+
+**AI Memory · Reasoning · Execution Control** (`RFC-0001..0004`): combines seven biologically inspired computational memory and reasoning mechanisms with a deterministic pre-execution control gate.
+
+| Layer | What It Does | Verification & Code |
+| :--- | :--- | :--- |
+| **Memory** | Bi-temporal, provenance-linked graph and vector state across Work, People, and Life | [`RFC-0001`](https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/0001-exogram-protocol-specification.md) · [`RFC-0004`](https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/rfcs/0004-biological-causal-neural-cortex-v9.md) |
+| **Reasoning** | Directional causal edges, sparse competition, inhibitory supersession, multi-hop credit, counterfactual cuts, `AS OF` replay, prospective triggers | [`RFC-0004`](https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/rfcs/0004-biological-causal-neural-cortex-v9.md) |
+| **Governance** | Deterministic outbound disclosure veto plus SHA-256 `state_hash` action authorization | [`RFC-0001..0004`](https://github.com/Richard-Ewing/exogram-protocol-rfc) |
+| **Verification** | 75-check local specification benchmark (`50/50` positive, `25/25` negative controls, 2 executed baselines, zero API keys) | [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk) · [`BENCHMARK_REPORT_V9.md`](https://github.com/Richard-Ewing/exogram-sdk/blob/main/benchmarks/BENCHMARK_REPORT_V9.md) |
 
 ### Selected Writing
 
