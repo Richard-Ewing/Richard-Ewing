@@ -2,7 +2,7 @@
 
 Seattle, WA · [richardewing.io](https://richardewing.io) · [exogram.ai](https://exogram.ai) · [careerwin.ai](https://careerwin.ai) · [LinkedIn](https://www.linkedin.com/in/richard-ewing-mba) · [YouTube](https://www.youtube.com/@RichardEwingAI)
 
-Most software leaves you doing the cleanup yourself. I build three products to stop that, and I write about the hidden bills companies find six months after buying AI.
+Most software leaves you doing the cleanup yourself. I build tools for the problems that follow, and I write about the hidden bills companies find six months after buying AI.
 
 ### What I Build
 
