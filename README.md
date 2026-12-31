@@ -1,32 +1,47 @@
 # Richard Ewing
 
-**Product Executive, Systems Architect & Builder**
+Seattle, WA · [richardewing.io](https://richardewing.io) · [exogram.ai](https://exogram.ai) · [careerwin.ai](https://careerwin.ai)
 
-Architect of [Exogram.ai](https://exogram.ai) · Founder of [CareerWin.ai](https://careerwin.ai) · Author at [RichardEwing.io](https://richardewing.io)
+Most AI tools make people do cleanup work they never asked for. You close a chat tab and have to re-explain your job all over again. Resume bots invent fake numbers you have to defend awkwardly in an interview, then Workday wipes your form when you hit submit. Finance teams keep signing six-figure software renewals while nobody can show whether engineering got faster or inference bills just ate the margin.
 
-I design and ship production AI systems, deterministic safety gates, browser automation engines, and edge web platforms on Cloudflare Workers, Next.js, TypeScript, and Python.
+I build live software and open-source tools to fix those three messes.
 
 ---
 
-### Shipped Systems & Open-Source Packages
+### What I Actually Build
 
-| Project | What It Does | Links |
+#### [Exogram.ai](https://exogram.ai) - One Personal Memory Across Every AI You Use
+Switch from ChatGPT to Claude to Gemini and you spend the first ten minutes re-explaining who you work with, what broke last week, and what you are trying to finish. Paste private notes into random chat windows and you lose track of where that context went.
+
+Exogram gives you one encrypted personal memory and workspace across work, people, and home life. Connect ChatGPT, Claude, Gemini, or your desktop screen to the same living memory you own. Answers come back as editable checklists, drafts, and decision tables instead of walls of dead text, and nothing gets sent or changed until you click approve (with one-click undo if the AI guesses wrong).
+
+- **Under the hood (Dec 2026):** Gemini 4 Hydrogen and Neon routing with a trained decision router, live screen stream and desktop companion, encrypted multi-hop personal memory graph, strict PII stripping before public web subtasks, Jan 2027 safety and 18+ gates, and sub-millisecond action checks.
+- **Open-source code and spec:** [`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc) (MIT spec) · [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk) (`pip install exogram`, `uvx mcp-server-exogram --local`).
+
+#### [CareerWin.ai](https://careerwin.ai) - Honest Job Applications That Do Not Break Mid-Form
+Generic AI resume writers stuff made-up percentages into your history, turn an ICU Charge Nurse or fleet mechanic into a Silicon Valley product manager, and fail quietly the second Workday or iCIMS resets a controlled form input.
+
+CareerWin (`v0.2.594` Web, `v5.3.4` Chrome Extension) starts from what you actually did. Drop in your old resume, answer short plain-English questions where proof is thin, and export a clean 1-to-2 page PDF, Word `.docx`, and matching LinkedIn profile with zero invented employers or metrics. Before you apply, a blunt 4-person hiring panel picks holes in your draft so you fix weak spots before a real recruiter sees them. When you do apply, the Chrome extension fills stubborn Workday, Greenhouse, Lever, Ashby, and iCIMS portals (including embedded iframes) without wiping your answers on submit. Built across 23 real job families: hospital nursing, skilled trades, military veterans, accounting, operations, and software.
+
+- **Open-source code:** [`careerwin`](https://github.com/Richard-Ewing/careerwin) (walkthrough) · [`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer) (`npx shadow-ats-piercer`) · [`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council) (`npx adversarial-council`) · [`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp) (`npx careerwin-mcp`).
+
+#### [RichardEwing.io](https://richardewing.io) - Math for CFOs, CTOs, and Engineering Leaders
+Buying AI seats is easy. Proving to a CFO or board whether those seats lowered cost per feature or just multiplied code cleanup is harder.
+
+RichardEwing.io holds the interactive calculators, cost audits, and field notes I use with CFOs, CTOs, VPs of Engineering, and Operations Leads to price technical debt, inference burn, and R&D capitalization risk. The production site runs on Next.js 16 and Cloudflare Workers inside a hard 1.00M ms/day CPU cap, with every major edge, caching, security, and billing trade-off written down in **33 Architecture Decision Records** ([`docs/adr/README.md`](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md)).
+
+---
+
+### Open-Source Packages & Specs
+
+| Repository | Try It / Read It | CI / License |
 | :--- | :--- | :--- |
-| **[Exogram.ai](https://exogram.ai)** | Governed personal AI workspace with a multi-hop personal memory graph, two-tier privacy routing, generative UI tiles, and deterministic pre-action gates. | [Live App](https://exogram.ai) · [RFC-0001](https://github.com/Richard-Ewing/exogram-protocol-rfc) · [SDK](https://github.com/Richard-Ewing/exogram-sdk) |
-| **[CareerWin.ai](https://careerwin.ai)** | Evidence-grounded career compiler across 23 O\*NET 31.0 / ESCO occupational families, paired with a 4-seat adversarial hiring committee and Shadow-DOM ATS engine. | [Live App](https://careerwin.ai) · [Showcase](https://github.com/Richard-Ewing/careerwin) · [MCP](https://github.com/Richard-Ewing/careerwin-mcp) |
-| **[RichardEwing.io](https://richardewing.io)** | Production Next.js 16 and Cloudflare Workers platform with interactive AI unit-economics calculators, governance audits, and 33 Architecture Decision Records. | [Live Site](https://richardewing.io) · [Source](https://github.com/Richard-Ewing/Richardewing.io) · [ADRs](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md) |
-| **[`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk)** | Python and TypeScript SDK plus FastMCP server (`pip install exogram`, `uvx mcp-server-exogram --local`) for persistent memory and action governance. | [Repo](https://github.com/Richard-Ewing/exogram-sdk) |
-| **[`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)** | Zero-dependency nested Shadow-DOM traversal and React 18/19 Fiber `_valueTracker` bridge for Workday, Greenhouse, Lever, Ashby, and iCIMS (`npx shadow-ats-piercer`). | [Repo](https://github.com/Richard-Ewing/shadow-ats-piercer) |
-| **[`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)** | 2ms zero-token anti-sycophancy deliberation protocol for multi-agent LLM workflows enforcing independent seat contracts and echo-chamber gates (`npx adversarial-council`). | [Repo](https://github.com/Richard-Ewing/adversarial-council) |
-| **[`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)** | Model Context Protocol server for Claude Desktop, Cursor, and Antigravity covering occupation primitives, ATS checks, and hiring-committee simulation (`npx careerwin-mcp`). | [Repo](https://github.com/Richard-Ewing/careerwin-mcp) |
-
----
-
-### Architecture Decisions & Engineering Focus
-
-- **Documented Systems Governance:** Maintain **33 Accepted Architecture Decision Records** ([`docs/adr/README.md`](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md)) and an open protocol spec ([`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc)) covering edge CPU budgets, fail-closed security gates, and streaming generative UI.
-- **Deterministic AI Safety:** Replace probabilistic LLM-as-a-Judge checks with sub-millisecond state-hash gates, strict PII stripping between personal and public subtasks, and verifiable audit trails.
-- **Edge & Browser Infrastructure:** Production Next.js 16 on Cloudflare Workers, Supabase Postgres with row-level security, Stripe HMAC checkout, Chrome Extensions piercing nested Shadow DOMs, and zero-dependency MCP servers.
+| [`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc) | Open spec for personal AI memory, privacy tiers, and action approval | MIT |
+| [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk) | `pip install exogram` / `uvx mcp-server-exogram --local` | PyPI / npm / MIT |
+| [`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io) | Live Next.js 16 + Cloudflare Workers platform and 33 ADRs | Lighthouse CI |
+| [`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer) | `npx shadow-ats-piercer` (Shadow-DOM + React 18/19 Fiber inputs) | [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml) |
+| [`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council) | `npx adversarial-council` (2ms echo-chamber check for AI panels) | [![CI](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml) |
+| [`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp) | `npx careerwin-mcp` (MCP server for 23 job families and ATS checks) | [![CI](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml) |
 
 ---
 
@@ -42,6 +57,6 @@ I design and ship production AI systems, deterministic safety gates, browser aut
 
 ---
 
-### Connect
+### Elsewhere
 
-[richardewing.io](https://richardewing.io) · [exogram.ai](https://exogram.ai) · [careerwin.ai](https://careerwin.ai) · [LinkedIn](https://www.linkedin.com/in/richard-ewing-mba) · [BuiltIn](https://builtin.com/authors/richard-ewing) · [CIO.com](https://www.cio.com/author/richard-ewing/) · [The AI Economist](https://theaieconomist.beehiiv.com)
+[LinkedIn](https://www.linkedin.com/in/richard-ewing-mba) · [YouTube (@RichardEwingAI)](https://www.youtube.com/@RichardEwingAI) · [BuiltIn](https://builtin.com/authors/richard-ewing) · [CIO.com](https://www.cio.com/author/richard-ewing/) · [The AI Economist](https://theaieconomist.beehiiv.com)
