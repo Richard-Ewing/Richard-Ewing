@@ -2,84 +2,72 @@
 
 Seattle, WA · [richardewing.io](https://richardewing.io) · [exogram.ai](https://exogram.ai) · [careerwin.ai](https://careerwin.ai)
 
-Most software leaves people doing cleanup they never signed up for. You should not need a PhD in prompt engineering and four paid chatbot tabs just to get an AI that remembers your life. Looking for a job should not mean sending 40 applications into a black hole, fixing fake numbers an AI resume tool made up, or re-typing your entire work history into broken forms. And no CFO should sit in a board meeting wondering why AI bills doubled while shipping stayed flat.
+I build software that saves normal people from doing cleanup work they never signed up for.
 
-I build live products and zero-dependency open-source tools to fix those three problems.
-
----
-
-### 1. [Exogram.ai](https://exogram.ai) - A Conversational AI That Knows Your Life (No PhD in Prompt Engineering)
-
-Standard chatbots make you pay $60 to $100+ a month across four tabs, quiz you with 20 follow-up questions, forget what you told them on Friday, and dump 2,000-word walls of text you still have to turn into real work yourself.
-
-**[Exogram.ai](https://exogram.ai)** is a conversational AI you just talk to normally ($0 Free Forever or $19/mo Pro). One plain sentence connects what matters across your work, your people, and your home schedule, puts clickable plans, drafts, and checklists right beside chat, and asks your permission before sending anything or touching your screen.
-
-<p align="center">
-  <img src="./assets/exogram-workspace-retina.png" alt="Live Exogram.ai conversational workspace with 6-hop neural bridge, living bento cards, and interactive cost calculator" width="100%" />
-</p>
-
-#### Static Frozen LLMs vs. Exogram Biological Causal Neural Cortex v9.0 (`< 1 ms` V8 Edge)
-
-<p align="center">
-  <img src="./assets/exogram-biological-brain-vs-llm.svg" alt="Static Frozen LLMs vs Exogram Biological Causal Cortex v9.0" width="100%" />
-</p>
-
-| Benchmark Axis (50 Deterministic Scenarios) | Flat Vector RAG | Assoc GraphRAG | **Exogram v9.0** |
-| :--- | :--- | :--- | :--- |
-| **Multi-Hop Causal Constraint Recall** | 30% | 50% | **100%** |
-| **GABA `-1` Toggle Supersession (`A -> B -> A`)** | 20% | 40% | **100% (0% zombie leaks)** |
-| **Pearl `do(X)` Counterfactual & Time-Cell Replay** | 0% | 20% | **100%** |
-| **Basal Ganglia `0.07 ms` Outbound Secret Veto** | 0% | 75% | **100% (0% secret leaks)** |
-| **Prospective `triggers_when` + 3-Factor STDP Credit** | 0% | 10% | **100%** |
-
-- **Verify in 1 command (`< 50 ms`, zero API keys):** `git clone https://github.com/Richard-Ewing/exogram-sdk && node exogram-sdk/benchmarks/run_v9_benchmark.mjs`
-- **For engineers:** Routes across 16 AI providers (including Gemini 4 Hydrogen and Neon), runs 3-stage parallel agent swarms, renders 30+ interactive workspace tiles, pairs RAG + Knowledge Graph + Biological Causal Neural Network (`0.235 ms` median V8 CPU: asymmetric STDP `0.62x` retrograde axons, sparse `k`-WTA pruning, `+0.45x` 3-factor STDP eligibility credit, Pearl `do(X)` counterfactual surgery, bi-temporal `AS OF` time-cells, frontopolar `triggers_when` engrams, and `0.07 ms` Basal Ganglia outbound Theory-of-Mind secret veto), and ships a Mac/Windows Desktop Companion with `Approve Step` safety. Open spec at [`RFC-0004`](https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/rfcs/0004-biological-causal-neural-cortex-v9.md) · optional SDK/MCP bridge at [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk).
-
----
-
-### 2. [CareerWin.ai](https://careerwin.ai) - Stop Sending 40 Applications Into a Black Hole
-
-Job hunting breaks people down in very specific ways: you send dozens of applications and get zero replies, AI resume tools invent fake percentages you cannot defend in an interview, mismatched LinkedIn dates quietly trip background checks, and employer portals force you to re-type the same work history over and over.
-
-**[CareerWin.ai](https://careerwin.ai)** (`v0.2.594` Web, `v5.3.4` Chrome Extension) starts from work you actually did. Drop in your old resume, check that your dates match LinkedIn before a recruiter or background check flags them, answer five short plain-English questions where details are thin, and export clean 1-to-2 page PDF and Word resumes with zero made-up metrics. Before you submit, a blunt 4-person hiring panel tells you what will get cut so you fix weak spots first. Built across 26 career fields including hospital nursing, skilled trades, military veterans, finance, operations, and software.
-
-<p align="center">
-  <img src="./assets/careerwin-live-results-retina.png" alt="Live CareerWin.ai 5-part Resume Teardown scorecard on a real Supply Chain and Warehouse Operations resume" width="100%" />
-</p>
-
-#### Why Generic AI Resume Tools Get Cut vs. How CareerWin Grounds Every Line
-
-<p align="center">
-  <img src="./assets/careerwin-ai-slop-vs-fact-checked.svg" alt="Comparison: Generic AI Resume Tools vs Keyword Stuffers vs CareerWin Fact-Checked Flow" width="100%" />
-</p>
-
-- **For engineers:** Unified 6-format resume/LinkedIn parser, structured JSON compiler across 26 career fields, 2ms anti-sycophancy hiring panel audit ([`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)), zero-dependency browser form engine ([`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)), MCP server ([`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)), and architecture walkthrough ([`careerwin`](https://github.com/Richard-Ewing/careerwin)).
-
----
-
-### 3. [RichardEwing.io](https://richardewing.io) - Defending AI Spend to a Skeptical CFO
-
-Buying AI seats takes ten minutes. Explaining to a CFO or board six months later why your software bill doubled while engineering velocity stayed flat is where leaders lose trust.
-
-**[RichardEwing.io](https://richardewing.io)** holds the live calculators, cost audits, and blunt field notes CFOs, CTOs, VPs of Engineering, and Operations Leads use to price code cleanup, inference burn, and R&D capitalization risk before another tool turns into shelfware.
-
-- **For engineers:** Production Next.js 16 on Cloudflare Workers inside a strict 1.00M ms/day CPU cap, ephemeral HMAC Stripe checkout, and **33 written Architecture Decision Records** ([`docs/adr/README.md`](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md)).
-
----
-
-### For Engineers: Standalone Open-Source Tools & Live CI
-
-Every developer package below has **0 runtime dependencies** (Node 20+), a built-in 10-second local demo, an agent-readable `llms.txt`, and passing GitHub Actions CI.
-
-| Repository | Try It in 10 Seconds | Status |
+| What I Build | What It Does (In Plain English) | Try It |
 | :--- | :--- | :--- |
-| **[`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard)** | Pre-commit & coding-agent Stop Hook catching leaked keys, fake `catch {}` mocks, and AI slop (`<50ms`, $0 tokens) | [![CI](https://github.com/Richard-Ewing/agent-ship-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/agent-ship-guard/actions/workflows/ci.yml) |
-| **[`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)** | `npx shadow-ats-piercer --benchmark` (fixes React 18/19 & Shadow-DOM wipes for AI browser agents) | [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml) |
-| **[`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)** | `npx adversarial-council --demo` (2ms zero-token echo-chamber killer for multi-agent LLM swarms) | [![CI](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml) |
-| **[`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk)** | `node benchmarks/run_v9_benchmark.mjs` / `uvx mcp-server-exogram --local` (v9.0 benchmark, Python/TS SDK & MCP) | [![CI](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml) |
-| **[`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc)** | Open specification for Biological Causal Cortex v9.0 (`RFC-0004`) & EAAP (`RFC-0001`) | MIT · `v9.0` |
-| **[`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io)** | Production Next.js 16 + Cloudflare Workers platform and 33 ADRs | Lighthouse CI |
-| **[`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)** | `npx careerwin-mcp --inspect` (MCP server for job checks and hiring panel critiques) | [![CI](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml) |
+| **Exogram** | One AI chat that remembers your work and home life so you stop repeating yourself. | [exogram.ai](https://exogram.ai) |
+| **CareerWin** | Helps real job seekers land interviews without fake AI numbers or re-typing forms. | [careerwin.ai](https://careerwin.ai) |
+| **RichardEwing.io** | Free AI cost calculators and blunt advice for CEOs and CFOs. | [richardewing.io](https://richardewing.io) |
+
+---
+
+### 1. [Exogram.ai](https://exogram.ai) - One AI That Actually Remembers Your Life
+
+Most people pay $60 to $100+ a month across three or four AI chats, re-explain their life every Monday, and still end up copy-pasting long walls of text into real work themselves.
+
+**[Exogram](https://exogram.ai)** is one calm AI chat (free forever, or $19/month). Just talk to it like a normal person. It remembers your work, your people, and your home schedule, puts ready-to-use plans and drafts right next to the chat, and always asks before sending anything.
+
+<p align="center">
+  <img src="./assets/exogram-plain-english.svg" alt="Why normal AI chats waste your time and what Exogram does instead" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/exogram-workspace-retina.png" alt="Live Exogram.ai chat turning one plain sentence into a finished weekend plan and cost calculator" width="100%" />
+</p>
+
+*Want to see how it works under the hood? Read the open blueprint at [`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc).*
+
+---
+
+### 2. [CareerWin.ai](https://careerwin.ai) - Stop Sending 40 Applications Into Silence
+
+Job hunting breaks people down: you send dozens of resumes and hear nothing, AI resume writers invent fake percentages you cannot defend in an interview, mismatched LinkedIn dates quietly trip background checks, and job portals make you re-type your whole career over and over.
+
+**[CareerWin](https://careerwin.ai)** starts from the real work you actually did. Drop in your old resume, check that your dates match LinkedIn before a background check flags them, answer 5 plain questions where details are thin, and get blunt feedback from a 4-person hiring panel before you apply. Built for real jobs across 26 career fields including nurses, electricians, warehouse managers, military veterans, finance, and tech.
+
+<p align="center">
+  <img src="./assets/careerwin-ai-slop-vs-fact-checked.svg" alt="Why generic AI resume tools get cut and how CareerWin grounds every line in your real work" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/careerwin-live-results-retina.png" alt="Live CareerWin.ai 5-part resume check scorecard on a real Supply Chain and Warehouse Operations resume" width="100%" />
+</p>
+
+*Want to see the full walkthrough and code behind it? Open [`careerwin`](https://github.com/Richard-Ewing/careerwin).*
+
+---
+
+### 3. [RichardEwing.io](https://richardewing.io) - Honest AI Math for Business Leaders
+
+Buying AI software for a company takes ten minutes. Explaining to your CFO six months later why your software bill doubled while real output stayed flat is where leaders lose trust.
+
+**[RichardEwing.io](https://richardewing.io)** has free cost calculators and blunt field guides that help CEOs, CFOs, and team leaders check whether AI spending is actually paying off before another tool turns into shelfware.
+
+*Want to inspect the website code and 33 written technical decisions? Open [`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io).*
+
+---
+
+### Free Tools I Share Publicly
+
+| Project | What It Does (In Plain English) |
+| :--- | :--- |
+| **[`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard)** | Stops AI coding tools from accidentally leaking passwords or faking tests. |
+| **[`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)** | Stops job application websites from erasing your typed answers when you hit submit. |
+| **[`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)** | Stops AI review panels from blindly agreeing with each other without real proof. |
+| **[`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk)** | Connects other apps and tools to Exogram's memory safely. |
+| **[`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc)** | Public blueprint showing how Exogram works under the hood. |
+| **[`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io)** | Full website code plus 33 written notes explaining every major decision. |
 
 ---
 
