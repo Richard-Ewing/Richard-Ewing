@@ -18,13 +18,22 @@ Standard chatbots make you pay $60 to $100+ a month across four tabs, quiz you w
   <img src="./assets/exogram-workspace-retina.png" alt="Live Exogram.ai conversational workspace with 6-hop neural bridge, living bento cards, and interactive cost calculator" width="100%" />
 </p>
 
-#### Why Standard AI Forgets vs. How Exogram's Personal Neural Network Works
+#### Static Frozen LLMs vs. Exogram Biological Causal Neural Cortex v9.0 (`< 1 ms` V8 Edge)
 
 <p align="center">
-  <img src="./assets/exogram-rag-vs-graph-vs-neural.svg" alt="Comparison: Standard RAG vs Static Knowledge Graph vs Exogram Personal Neural Network" width="100%" />
+  <img src="./assets/exogram-biological-brain-vs-llm.svg" alt="Static Frozen LLMs vs Exogram Biological Causal Cortex v9.0" width="100%" />
 </p>
 
-- **For engineers:** Routes across 16 AI providers (including Gemini 4 Hydrogen and Neon), runs 3-stage parallel agent swarms, renders 30+ interactive workspace tiles, learns corrections permanently across 5 layers with one-click undo, and ships a Mac/Windows Desktop Companion with `Approve Step` safety. Open spec at [`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc) · optional SDK/MCP bridge at [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk).
+| Benchmark Axis (50 Deterministic Scenarios) | Flat Vector RAG | Assoc GraphRAG | **Exogram v9.0** |
+| :--- | :--- | :--- | :--- |
+| **Multi-Hop Causal Constraint Recall** | 30% | 50% | **100%** |
+| **GABA `-1` Toggle Supersession (`A -> B -> A`)** | 20% | 40% | **100% (0% zombie leaks)** |
+| **Pearl `do(X)` Counterfactual & Time-Cell Replay** | 0% | 20% | **100%** |
+| **Basal Ganglia `0.07 ms` Outbound Secret Veto** | 0% | 75% | **100% (0% secret leaks)** |
+| **Prospective `triggers_when` + 3-Factor STDP Credit** | 0% | 10% | **100%** |
+
+- **Verify in 1 command (`< 50 ms`, zero API keys):** `git clone https://github.com/Richard-Ewing/exogram-sdk && node exogram-sdk/benchmarks/run_v9_benchmark.mjs`
+- **For engineers:** Routes across 16 AI providers (including Gemini 4 Hydrogen and Neon), runs 3-stage parallel agent swarms, renders 30+ interactive workspace tiles, pairs RAG + Knowledge Graph + Biological Causal Neural Network (`0.235 ms` median V8 CPU: asymmetric STDP `0.62x` retrograde axons, sparse `k`-WTA pruning, `+0.45x` 3-factor STDP eligibility credit, Pearl `do(X)` counterfactual surgery, bi-temporal `AS OF` time-cells, frontopolar `triggers_when` engrams, and `0.07 ms` Basal Ganglia outbound Theory-of-Mind secret veto), and ships a Mac/Windows Desktop Companion with `Approve Step` safety. Open spec at [`RFC-0004`](https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/rfcs/0004-biological-causal-neural-cortex-v9.md) · optional SDK/MCP bridge at [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk).
 
 ---
 
@@ -67,8 +76,8 @@ Every developer package below has **0 runtime dependencies** (Node 20+), a built
 | **[`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard)** | Pre-commit & coding-agent Stop Hook catching leaked keys, fake `catch {}` mocks, and AI slop (`<50ms`, $0 tokens) | [![CI](https://github.com/Richard-Ewing/agent-ship-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/agent-ship-guard/actions/workflows/ci.yml) |
 | **[`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)** | `npx shadow-ats-piercer --benchmark` (fixes React 18/19 & Shadow-DOM wipes for AI browser agents) | [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml) |
 | **[`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)** | `npx adversarial-council --demo` (2ms zero-token echo-chamber killer for multi-agent LLM swarms) | [![CI](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml) |
-| **[`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk)** | `pip install exogram` / `uvx mcp-server-exogram --local` (Python, TypeScript & local SQLite MCP bridge) | [![CI](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml) |
-| **[`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc)** | Open MIT architecture spec behind Exogram.ai (`v5.2.0`) | MIT · `v5.2.0` |
+| **[`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk)** | `node benchmarks/run_v9_benchmark.mjs` / `uvx mcp-server-exogram --local` (v9.0 benchmark, Python/TS SDK & MCP) | [![CI](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml) |
+| **[`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc)** | Open specification for Biological Causal Cortex v9.0 (`RFC-0004`) & EAAP (`RFC-0001`) | Apache 2.0 · `v9.0` |
 | **[`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io)** | Production Next.js 16 + Cloudflare Workers platform and 33 ADRs | Lighthouse CI |
 | **[`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)** | `npx careerwin-mcp --inspect` (MCP server for job checks and hiring panel critiques) | [![CI](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml) |
 
