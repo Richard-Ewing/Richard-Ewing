@@ -15,7 +15,7 @@ Standard chatbots make you pay $60 to $100+ a month across four tabs, quiz you w
 **[Exogram.ai](https://exogram.ai)** is a conversational AI you just talk to normally ($0 Free Forever or $19/mo Pro). One plain sentence connects what matters across your work, your people, and your home schedule, puts clickable plans, drafts, and checklists right beside chat, and asks your permission before sending anything or touching your screen.
 
 <p align="center">
-  <img src="./assets/exogram-real-demo.webp" alt="Live Exogram.ai conversational AI and 6-hop neural network demo" width="100%" />
+  <img src="./assets/exogram-workspace-retina.png" alt="Live Exogram.ai conversational workspace with 6-hop neural bridge, living bento cards, and interactive cost calculator" width="100%" />
 </p>
 
 #### Why Standard AI Forgets vs. How Exogram's Personal Neural Network Works
@@ -35,7 +35,13 @@ Job hunting breaks people down in very specific ways: you send dozens of applica
 **[CareerWin.ai](https://careerwin.ai)** (`v0.2.594` Web, `v5.3.4` Chrome Extension) starts from work you actually did. Drop in your old resume, check that your dates match LinkedIn before a recruiter or background check flags them, answer five short plain-English questions where details are thin, and export clean 1-to-2 page PDF and Word resumes with zero made-up metrics. Before you submit, a blunt 4-person hiring panel tells you what will get cut so you fix weak spots first. Built across 26 career fields including hospital nursing, skilled trades, military veterans, finance, operations, and software.
 
 <p align="center">
-  <img src="./assets/careerwin-real-demo.webp" alt="Live CareerWin.ai application and 5-step Resume Teardown product demo" width="100%" />
+  <img src="./assets/careerwin-live-results-retina.png" alt="Live CareerWin.ai 5-part Resume Teardown scorecard on a real Supply Chain and Warehouse Operations resume" width="100%" />
+</p>
+
+#### Why Generic AI Resume Tools Get Cut vs. How CareerWin Grounds Every Line
+
+<p align="center">
+  <img src="./assets/careerwin-ai-slop-vs-fact-checked.svg" alt="Comparison: Generic AI Resume Tools vs Keyword Stuffers vs CareerWin Fact-Checked Flow" width="100%" />
 </p>
 
 - **For engineers:** Unified 6-format resume/LinkedIn parser, structured JSON compiler across 26 career fields, 2ms anti-sycophancy hiring panel audit ([`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)), zero-dependency browser form engine ([`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)), MCP server ([`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)), and architecture walkthrough ([`careerwin`](https://github.com/Richard-Ewing/careerwin)).
