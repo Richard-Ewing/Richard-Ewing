@@ -33,11 +33,11 @@ I design and ship production AI systems, deterministic safety gates, browser aut
 ### Latest Writing
 
 <!-- WRITING:START -->
-- [The "You Have AI" 14-Day Deadline Trap](https://www.richardewing.io/blog/you-have-ai-14-day-deadline-trap) (2026-11-28)
-- [Rebuilding Internal Social Permission](https://www.richardewing.io/blog/rebuilding-internal-social-permission) (2026-11-28)
-- [The Death of Empire Building](https://www.richardewing.io/blog/death-of-headcount-empire-building) (2026-11-28)
-- [Stop Putting AI Agents on Your Org Chart](https://www.richardewing.io/blog/stop-putting-ai-agents-on-org-chart) (2026-11-28)
-- ["Mission Is the Boss" in Flatter Orgs](https://www.richardewing.io/blog/mission-is-the-boss-flatter-orgs) (2026-11-28)
+- [THE FULL WEEK IN AI: WHAT ACTUALLY CHANGED.](https://theaieconomist.beehiiv.com/p/the-full-week-in-ai-what-actually-changed) (2026-10-09)
+- [AI Founder Post-Mortem: 3 Failed Builds and Lessons Learned](https://theaieconomist.beehiiv.com/p/ai-founder-post-mortem-3-failed-builds-and-lessons-learned) (2026-09-25)
+- [The AI Economist: Product Strategy When Build Costs Drop](https://theaieconomist.beehiiv.com/p/the-ai-economist-product-strategy-when-build-costs-drop-282c) (2026-09-18)
+- [Solving AI Engineering Bottlenecks: A Leadership Guide](https://theaieconomist.beehiiv.com/p/solving-ai-engineering-bottlenecks-a-leadership-guide) (2026-09-11)
+- [The Software Factory Is Running 24/7 (And Nobody Wants the Output)](https://theaieconomist.beehiiv.com/p/the-software-factory-is-running-24-7-and-nobody-wants-the-output-c01a) (2026-09-07)
 <!-- WRITING:END -->
 
 ---
