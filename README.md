@@ -4,7 +4,7 @@ Seattle, WA · [richardewing.io](https://richardewing.io) · [exogram.ai](https:
 
 Most software leaves people doing cleanup they never signed up for. You should not need a PhD in prompt engineering and four paid chatbot tabs just to get an AI that remembers your life. Looking for a job should not mean sending 40 applications into a black hole, fixing fake numbers an AI resume tool made up, or re-typing your entire work history into broken forms. And no CFO should sit in a board meeting wondering why AI bills doubled while shipping stayed flat.
 
-I build live products to fix those three problems.
+I build live products and zero-dependency open-source tools to fix those three problems.
 
 ---
 
@@ -12,10 +12,10 @@ I build live products to fix those three problems.
 
 Standard chatbots make you pay $60 to $100+ a month across four tabs, quiz you with 20 follow-up questions, forget what you told them on Friday, and dump 2,000-word walls of text you still have to turn into real work yourself.
 
-**[Exogram.ai](https://exogram.ai)** is a conversational AI you just talk to normally (`$0` Free Forever or `$19/mo` Pro). One plain sentence connects what matters across your work, your people, and your home schedule, puts clickable plans, drafts, and checklists right beside chat, and asks your permission before sending anything or touching your screen.
+**[Exogram.ai](https://exogram.ai)** is a conversational AI you just talk to normally ($0 Free Forever or $19/mo Pro). One plain sentence connects what matters across your work, your people, and your home schedule, puts clickable plans, drafts, and checklists right beside chat, and asks your permission before sending anything or touching your screen.
 
 <p align="center">
-  <img src="./assets/exogram-showcase.webp" alt="Exogram conversational AI workspace connecting work, people, and life" width="100%" />
+  <img src="./assets/exogram-real-demo.webp" alt="Live Exogram.ai conversational AI and 6-hop neural network demo" width="100%" />
 </p>
 
 #### Why Standard AI Forgets vs. How Exogram's Personal Neural Network Works
@@ -32,13 +32,13 @@ Standard chatbots make you pay $60 to $100+ a month across four tabs, quiz you w
 
 Job hunting breaks people down in very specific ways: you send dozens of applications and get zero replies, AI resume tools invent fake percentages you cannot defend in an interview, mismatched LinkedIn dates quietly trip background checks, and employer portals force you to re-type the same work history over and over.
 
-**[CareerWin.ai](https://careerwin.ai)** (`v0.2.594` Web, `v5.3.4` Chrome Extension) starts from work you actually did. Drop in your old resume, check that your dates match LinkedIn before a recruiter or background check flags them, answer five short plain-English questions where details are thin, and export clean 1-to-2 page PDF and Word resumes with zero made-up metrics. Before you submit, a blunt 4-person hiring panel tells you what will get cut so you fix weak spots first. Built for hospital nurses, skilled trades, military veterans, finance, operations, and tech alike.
+**[CareerWin.ai](https://careerwin.ai)** (`v0.2.594` Web, `v5.3.4` Chrome Extension) starts from work you actually did. Drop in your old resume, check that your dates match LinkedIn before a recruiter or background check flags them, answer five short plain-English questions where details are thin, and export clean 1-to-2 page PDF and Word resumes with zero made-up metrics. Before you submit, a blunt 4-person hiring panel tells you what will get cut so you fix weak spots first. Built across 26 career fields including hospital nursing, skilled trades, military veterans, finance, operations, and software.
 
 <p align="center">
-  <img src="./assets/careerwin-wizard-demo.webp" alt="CareerWin 5-Step Setup Wizard turning an old resume into a verified application" width="100%" />
+  <img src="./assets/careerwin-real-demo.webp" alt="Live CareerWin.ai application and 5-step Resume Teardown product demo" width="100%" />
 </p>
 
-- **For engineers:** Unified 6-format resume/LinkedIn parser, structured JSON compiler across 23 job families, 2ms anti-sycophancy hiring panel audit ([`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)), zero-dependency browser form engine ([`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)), MCP server ([`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)), and 10-stage walkthrough ([`careerwin`](https://github.com/Richard-Ewing/careerwin)).
+- **For engineers:** Unified 6-format resume/LinkedIn parser, structured JSON compiler across 26 career fields, 2ms anti-sycophancy hiring panel audit ([`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)), zero-dependency browser form engine ([`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)), MCP server ([`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)), and architecture walkthrough ([`careerwin`](https://github.com/Richard-Ewing/careerwin)).
 
 ---
 
@@ -52,16 +52,19 @@ Buying AI seats takes ten minutes. Explaining to a CFO or board six months later
 
 ---
 
-### For Engineers: Open-Source Packages, Specs & Live CI
+### For Engineers: Standalone Open-Source Tools & Live CI
 
-| Repository | What It Gives You | Status |
+Every developer package below has **0 runtime dependencies** (Node 20+), a built-in 10-second local demo, an agent-readable `llms.txt`, and passing GitHub Actions CI.
+
+| Repository | Try It in 10 Seconds | Status |
 | :--- | :--- | :--- |
-| [`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc) | Open MIT spec behind Exogram.ai (neural memory, parallel swarms, safety gates) | MIT · `v5.2.0` |
-| [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk) | `pip install exogram` / `uvx mcp-server-exogram --local` (optional SDK and MCP bridge) | [![CI](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml) |
-| [`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io) | Production Next.js 16 + Cloudflare Workers platform and 33 ADRs | Lighthouse CI |
-| [`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer) | `npx shadow-ats-piercer` (fixes broken employer form autofill across Shadow DOMs) | [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml) |
-| [`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council) | `npx adversarial-council` (2ms echo-chamber detector for multi-agent AI panels) | [![CI](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml) |
-| [`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp) | `npx careerwin-mcp` (MCP server for job checks and hiring panel critiques) | [![CI](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml) |
+| **[`agent-ship-guard`](https://github.com/Richard-Ewing/agent-ship-guard)** | Pre-commit & coding-agent Stop Hook catching leaked keys, fake `catch {}` mocks, and AI slop (`<50ms`, $0 tokens) | [![CI](https://github.com/Richard-Ewing/agent-ship-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/agent-ship-guard/actions/workflows/ci.yml) |
+| **[`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer)** | `npx shadow-ats-piercer --benchmark` (fixes React 18/19 & Shadow-DOM wipes for AI browser agents) | [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml) |
+| **[`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council)** | `npx adversarial-council --demo` (2ms zero-token echo-chamber killer for multi-agent LLM swarms) | [![CI](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml) |
+| **[`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk)** | `pip install exogram` / `uvx mcp-server-exogram --local` (Python, TypeScript & local SQLite MCP bridge) | [![CI](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml) |
+| **[`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc)** | Open MIT architecture spec behind Exogram.ai (`v5.2.0`) | MIT · `v5.2.0` |
+| **[`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io)** | Production Next.js 16 + Cloudflare Workers platform and 33 ADRs | Lighthouse CI |
+| **[`careerwin-mcp`](https://github.com/Richard-Ewing/careerwin-mcp)** | `npx careerwin-mcp --inspect` (MCP server for job checks and hiring panel critiques) | [![CI](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/careerwin-mcp/actions/workflows/ci.yml) |
 
 ---
 
