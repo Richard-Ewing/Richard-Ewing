@@ -2,13 +2,13 @@
 
 Seattle, WA · [richardewing.io](https://richardewing.io) · [exogram.ai](https://exogram.ai) · [careerwin.ai](https://careerwin.ai) · [LinkedIn](https://www.linkedin.com/in/richard-ewing-mba) · [YouTube](https://www.youtube.com/@RichardEwingAI)
 
-I build software that cuts out busywork and write about what AI actually costs companies to run.
+Most software leaves you doing the cleanup yourself. I build three products to stop that, and I write about the hidden bills companies find six months after buying AI.
 
 ### What I Build
 
-- **[Exogram](https://exogram.ai)** - One conversational AI backed by a personal memory network that remembers your work, people, and home life so you stop repeating yourself across four paid chatbots. ([open blueprint](https://github.com/Richard-Ewing/exogram-protocol-rfc))
-- **[CareerWin](https://careerwin.ai)** - Honest job-search software built strictly from work you actually did: checks your LinkedIn dates before background checks flag them, runs a blunt 4-person hiring panel before you apply, and stops employer forms from wiping your answers. ([Chrome extension](https://chromewebstore.google.com/detail/careerwin-ai-job-applicat/hndikjplphkgdhlkhhflflmfeefkgeaa) · [code](https://github.com/Richard-Ewing/careerwin))
-- **[RichardEwing.io](https://richardewing.io)** - Free AI cost calculators and blunt field guides helping CEOs and CFOs see whether AI spending actually pays off. ([33 engineering decisions](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md))
+- **[Exogram](https://exogram.ai)** - You shouldn't pay $80 a month across four chatbots just to re-explain your life every Monday morning. Exogram is one calm chat that remembers your work, your people, and your home schedule, builds real drafts beside the chat, and asks before sending anything. ([blueprint](https://github.com/Richard-Ewing/exogram-protocol-rfc))
+- **[CareerWin](https://careerwin.ai)** - Sending 40 applications and hearing silence breaks people down, and AI resume writers make it worse by making up fake numbers you can't defend in an interview. CareerWin builds strictly from work you actually did, catches LinkedIn date mismatches before background checks do, and gives you blunt feedback from a 4-person hiring panel before you apply. ([Chrome extension](https://chromewebstore.google.com/detail/careerwin-ai-job-applicat/hndikjplphkgdhlkhhflflmfeefkgeaa) · [code](https://github.com/Richard-Ewing/careerwin))
+- **[RichardEwing.io](https://richardewing.io)** - Buying AI seats takes ten minutes. Explaining to a skeptical CFO six months later why your software bill doubled while real work stayed flat is where leaders lose trust. Free cost calculators and blunt field notes for CEOs, CFOs, and team leads. ([33 written decisions](https://github.com/Richard-Ewing/Richardewing.io/blob/main/docs/adr/README.md))
 
 ### Selected Writing
 
