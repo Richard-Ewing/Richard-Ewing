@@ -37,7 +37,7 @@ RichardEwing.io holds the interactive calculators, cost audits, and field notes 
 | Repository | Try It / Read It | CI / License |
 | :--- | :--- | :--- |
 | [`exogram-protocol-rfc`](https://github.com/Richard-Ewing/exogram-protocol-rfc) | Open spec for personal AI memory, privacy tiers, and action approval | MIT |
-| [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk) | `pip install exogram` / `uvx mcp-server-exogram --local` | PyPI / npm / MIT |
+| [`exogram-sdk`](https://github.com/Richard-Ewing/exogram-sdk) | `pip install exogram` / `uvx mcp-server-exogram --local` | [![CI](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml) |
 | [`Richardewing.io`](https://github.com/Richard-Ewing/Richardewing.io) | Live Next.js 16 + Cloudflare Workers platform and 33 ADRs | Lighthouse CI |
 | [`shadow-ats-piercer`](https://github.com/Richard-Ewing/shadow-ats-piercer) | `npx shadow-ats-piercer` (Shadow-DOM + React 18/19 Fiber inputs) | [![CI](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/shadow-ats-piercer/actions/workflows/ci.yml) |
 | [`adversarial-council`](https://github.com/Richard-Ewing/adversarial-council) | `npx adversarial-council` (2ms echo-chamber check for AI panels) | [![CI](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml/badge.svg)](https://github.com/Richard-Ewing/adversarial-council/actions/workflows/ci.yml) |
